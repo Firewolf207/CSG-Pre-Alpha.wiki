@@ -1,1 +1,2 @@
-Welcome to the CSG-Pre-Alpha wiki!
+
+### _**Welcome to CSG wiki**_
